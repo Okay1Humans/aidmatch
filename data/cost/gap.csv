@@ -1,0 +1,7 @@
+state,measure,sample,estimate,standard_error
+Connecticut,eligible,504,75031.0,3143.846529333135
+Connecticut,in the gap,10,2294.0,1305.5971047762016
+Connecticut,"in the gap, not auto-qualified",3,196.0,117.0907767503487
+Pennsylvania,eligible,2440,316210.0,7417.348899708036
+Pennsylvania,in the gap,50,6095.0,1623.72528464639
+Pennsylvania,"in the gap, not auto-qualified",23,2028.0,568.2543004676692

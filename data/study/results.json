@@ -1,0 +1,61 @@
+{
+ "error_by_model": {
+  "no change": 3.29,
+  "same growth": 4.01,
+  "regression": 3.85
+ },
+ "versus_no_change": [
+  {
+   "model": "same growth",
+   "difference": 0.7209897580317611,
+   "low": -0.18542992497864202,
+   "high": 1.6534427892023777,
+   "years_better": 4,
+   "years": 11
+  },
+  {
+   "model": "regression",
+   "difference": 0.5566497472780191,
+   "low": 0.12454786121733853,
+   "high": 1.0958069672371005,
+   "years_better": 2,
+   "years": 11
+  }
+ ],
+ "r2_2024": 0.540441372323821,
+ "coefficients": [
+  {
+   "term": "Intercept",
+   "estimate": -3.464854266331763,
+   "low": -13.517349394065947,
+   "high": 6.587640861402422,
+   "p": 0.493582723692598
+  },
+  {
+   "term": "poverty_rate",
+   "estimate": 0.7749331994777449,
+   "low": 0.04110834074164904,
+   "high": 1.5087580582138407,
+   "p": 0.03880546811087358
+  },
+  {
+   "term": "unemployment",
+   "estimate": 2.328831185777494,
+   "low": -0.4418932218507483,
+   "high": 5.099555593405736,
+   "p": 0.09800520542588247
+  }
+ ],
+ "snap_2024_census": 1988408.0,
+ "forecast_2025": {
+  "no change": 1988408.0,
+  "same growth": 1993976.300677246,
+  "regression": 1997747.2037666284
+ },
+ "actual_2025_dhs": 1956135,
+ "actual_2026_dhs": 1721860,
+ "test_years": [
+  2014,
+  2024
+ ]
+}

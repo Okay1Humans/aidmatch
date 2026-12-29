@@ -1,0 +1,77 @@
+{
+ "picked": "average of all models",
+ "chosen_on": {
+  "average of all models": 1.09,
+  "average of season and trend": 1.108,
+  "boosted trees": 1.126,
+  "ridge regression": 1.153,
+  "no change": 1.206,
+  "shared season": 1.3,
+  "recent trend": 1.358,
+  "last year's season": 1.734
+ },
+ "judged_on": {
+  "average of all models": 1.497,
+  "average of season and trend": 1.545,
+  "boosted trees": 1.409,
+  "last year's season": 1.73,
+  "no change": 1.579,
+  "recent trend": 1.794,
+  "ridge regression": 1.573,
+  "shared season": 1.565
+ },
+ "result": {
+  "miss": 1.4966028032327303,
+  "base_miss": 1.5793670227316692,
+  "improvement": 5.240341118164551,
+  "gain": 0.08276421949893893,
+  "low": -0.0414358401986239,
+  "high": 0.25122948913545157,
+  "months_better": 8,
+  "months": 12
+ },
+ "county_test": {
+  "large counties": {
+   "places": 36,
+   "miss": 2.5584896454691335,
+   "base_miss": 2.443079892311042,
+   "improvement": -4.723945112123176,
+   "gain": -0.11540975315809161,
+   "low": -0.2553062562747573,
+   "high": 0.030128084779328372,
+   "months_better": 12,
+   "months": 36,
+   "all_models": {
+    "average of all models": 2.558,
+    "average of season and trend": 2.329,
+    "boosted trees": 3.207,
+    "last year's season": 3.268,
+    "no change": 2.443,
+    "recent trend": 2.697,
+    "ridge regression": 3.015,
+    "shared season": 2.581
+   }
+  },
+  "all counties": {
+   "places": 67,
+   "miss": 3.3003588599338642,
+   "base_miss": 3.149596584714464,
+   "improvement": -4.7867170021416605,
+   "gain": -0.1507622752194003,
+   "low": -0.2508176049578156,
+   "high": -0.04037316380787242,
+   "months_better": 9,
+   "months": 36,
+   "all_models": {
+    "average of all models": 3.3,
+    "average of season and trend": 3.2,
+    "boosted trees": 3.829,
+    "last year's season": 4.299,
+    "no change": 3.15,
+    "recent trend": 3.584,
+    "ridge regression": 3.644,
+    "shared season": 3.322
+   }
+  }
+ }
+}

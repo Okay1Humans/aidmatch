@@ -1,0 +1,22 @@
+{
+ "groups": 31,
+ "pages": 53,
+ "links_checked": 1117,
+ "links_seen": 1261,
+ "broken": 120,
+ "share": 0.10743061772605192,
+ "low": 0.04206025181346578,
+ "high": 0.19987183887842197,
+ "groups_with_broken": 20,
+ "share_without_worst_group": 0.0639763779527559,
+ "median_group_share": 0.05263157894736842,
+ "flagged_tested": 28,
+ "flagged_confirmed": 26,
+ "confirmed_interval": [
+  0.7735426157408214,
+  0.9801883525522292
+ ],
+ "fine_tested": 15,
+ "fine_confirmed": 15,
+ "groups_tried": 102
+}

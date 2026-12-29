@@ -1,0 +1,52 @@
+state,result,linked_from,limits_year,url,pages_read,errors,start
+AL,current,,2026.0,https://www.alabamapublichealth.gov/wic/eligibility.html,16,0,https://www.alabamapublichealth.gov/wic/eligibility.html
+AK,current,,2026.0,https://health.alaska.gov/en/services/division-of-public-assistance-dpa-services/wic/,5,2,https://health.alaska.gov/en/services/division-of-public-assistance-dpa-services/wic/
+AZ,current,,2026.0,https://www.azdhs.gov/documents/prevention/azwic/wic-income-eng.pdf,16,0,https://www.azdhs.gov/documents/prevention/azwic/wic-income-eng.pdf
+AR,current,,2026.0,https://healthy.arkansas.gov/wp-content/uploads/WIC-FY27-Income-Guidelines.pdf,16,0,https://healthy.arkansas.gov/wp-content/uploads/WIC-FY27-Income-Guidelines.pdf
+CA,current,,2026.0,https://myfamily.wic.ca.gov/Home/AmIEligible,16,0,https://myfamily.wic.ca.gov/Home/AmIEligible
+CO,current,,2026.0,https://www.coloradowic.gov/2026-2027-income-eligibility-guidelines,16,0,https://www.coloradowic.gov/2026-2027-income-eligibility-guidelines
+CT,out of date,,2025.0,https://portal.ct.gov/dph/-/media/departments-and-agencies/dph/dph/wic-2018/ct-wic-income-eligibility-guidelines-2025-2026.pdf?rev=0119605367344ef2846ef9e58227f58a&hash=BB5A99F2C8AB33052AD7C3D459760318,15,1,https://portal.ct.gov/dph/-/media/departments-and-agencies/dph/dph/wic-2018/ct-wic-income-eligibility-guidelines-2025-2026.pdf?rev=0119605367344ef2846ef9e58227f58a&hash=BB5A99F2C8AB33052AD7C3D459760318
+DE,current,,2026.0,https://delaware.wicresources.org/what-is-wic/,16,0,https://delaware.wicresources.org/what-is-wic/
+DC,not found,,,,15,0,https://dcwic.org/
+FL,current,,2026.0,https://www.floridahealth.gov/individual-family-health/womens-health/wic/,16,0,https://www.floridahealth.gov/individual-family-health/womens-health/wic/
+GA,current,,2026.0,https://dph.georgia.gov/document/document/ga-wic-income-eligibility-guidelines-effective-2026-2027/download,14,2,https://dph.georgia.gov/document/document/ga-wic-income-eligibility-guidelines-effective-2026-2027/download
+HI,not found,,,,14,2,https://health.hawaii.gov/wic/
+ID,current,,2026.0,https://healthandwelfare.idaho.gov/services-programs/food-assistance/apply-wic,14,0,https://healthandwelfare.idaho.gov/services-programs/food-assistance/apply-wic
+IL,current,,2026.0,https://www.dhs.state.il.us/page.aspx?item=147345,11,1,https://www.dhs.state.il.us/page.aspx?item=147345
+IN,current,,2026.0,https://www.in.gov/health/wic/eligibility-requirements/,13,1,https://www.in.gov/health/wic/eligibility-requirements/
+IA,current,,2026.0,https://hhs.iowa.gov/assistance-programs/food-assistance/wic-Iowa,16,0,https://hhs.iowa.gov/assistance-programs/food-assistance/wic-Iowa
+KS,current,,2026.0,https://www.kdhe.ks.gov/DocumentCenter/View/9168/Eligibility-and-Income-Guidelines-PDF,14,2,https://www.kdhe.ks.gov/DocumentCenter/View/9168/Eligibility-and-Income-Guidelines-PDF
+KY,current,,2026.0,https://www.chfs.ky.gov/agencies/dph/dmch/nsb/wnm/WIC%20Income%20Guidelines.pdf,7,0,https://www.chfs.ky.gov/agencies/dph/dmch/nsb/wnm/WIC%20Income%20Guidelines.pdf
+LA,current,,2026.0,https://louisianawic.org/wp-content/uploads/2026/06/INCOME-ELIGIBILITY-GUIDELINES-2026-2027-ENG.pdf,16,0,https://louisianawic.org/wp-content/uploads/2026/06/INCOME-ELIGIBILITY-GUIDELINES-2026-2027-ENG.pdf
+ME,current,,2026.0,https://www.maine.gov/dhhs/mecdc/sites/maine.gov.dhhs.mecdc/files/Appendix-CE-2-A%20Income%20Eligibility%20Guidelines%20Maine%20final.pdf,16,0,https://www.maine.gov/dhhs/mecdc/sites/maine.gov.dhhs.mecdc/files/Appendix-CE-2-A%20Income%20Eligibility%20Guidelines%20Maine%20final.pdf
+MD,current,,2026.0,https://health.maryland.gov/phpa/wic/Documents/O-00%20Income%20Guidelines%20ADA_Updated%20E_S%202025%204x9.pdf,15,1,https://health.maryland.gov/phpa/wic/Documents/O-00%20Income%20Guidelines%20ADA_Updated%20E_S%202025%204x9.pdf
+MA,blocked,,,,0,9,https://www.mass.gov/wic-information-for-participants
+MI,current,https://www.michigan.gov/mdhhs/assistance-programs/wic,2026.0,https://www.michigan.gov/mdhhs/-/media/Project/Websites/mdhhs/Assistance-Programs/WIC-Media/Ref-Income-Calculation-Reference-sheet.pdf?rev=a0f87cb86ed947cfa29a574ae0da692f,16,0,https://newmibridges.michigan.gov/s/isd-guest-ha-applyforbenefits?language=en_US
+MN,current,,2026.0,https://www.health.state.mn.us/people/wic/eligibility/index.html,15,1,https://www.health.state.mn.us/people/wic/eligibility/index.html
+MS,current,,2026.0,https://msdh.ms.gov/programs-services/womens-health/wic-nutrition-program/wic-income-guidelines,12,4,https://msdh.ms.gov/programs-services/womens-health/wic-nutrition-program/wic-income-guidelines
+MO,current,,2026.0,https://health.mo.gov/families/women-infants-children-wic/missouri-wic-income-guidelines,16,0,https://health.mo.gov/families/women-infants-children-wic/missouri-wic-income-guidelines
+MT,not found,,,,9,1,https://dphhs.mt.gov/ecfsd/wic/
+NE,current,,2026.0,https://dhhs.ne.gov/Pages/Eligibility-and-How-to-Apply.aspx,16,0,https://dhhs.ne.gov/Pages/Eligibility-and-How-to-Apply.aspx
+NV,not found,,,,16,0,https://nevadawic.org/
+NH,current,,2026.0,https://www.dhhs.nh.gov/programs-services/population-health/women-infants-children-nutrition-program/wic-eligibility,16,0,https://www.dhhs.nh.gov/programs-services/population-health/women-infants-children-nutrition-program/wic-eligibility
+NJ,current,,2026.0,https://nj.gov/health/fhs/wic/participants/apply-wic/income.shtml,16,0,https://nj.gov/health/fhs/wic/participants/apply-wic/income.shtml
+NM,current,,2026.0,https://www.isletapueblo.com/tribal-programs/wic-woman-infants-children/,15,1,https://www.isletapueblo.com/tribal-programs/wic-woman-infants-children/
+NY,current,,2026.0,https://www.health.state.ny.us/prevention/nutrition/wic/eligibility.htm,16,0,https://www.health.state.ny.us/prevention/nutrition/wic/eligibility.htm
+NC,current,,2026.0,https://www.ncdhhs.gov/divisions/child-and-family-well-being/community-nutrition-services-section/wic/participants/my-wic,16,0,https://www.ncdhhs.gov/divisions/child-and-family-well-being/community-nutrition-services-section/wic/participants/my-wic
+ND,current,,2026.0,https://www.hhs.nd.gov/food-programs/WIC/eligible,15,1,https://www.hhs.nd.gov/food-programs/WIC/eligible
+OH,not found,,,,1,0,https://odh.ohio.gov/know-our-programs/women-infants-children/welcome-to
+OK,current,,2026.0,https://oklahoma.gov/content/dam/ok/en/health/health2/aem-documents/family-health/wic/wic-income-eligibility-guidelines.pdf,14,1,https://oklahoma.gov/content/dam/ok/en/health/health2/aem-documents/family-health/wic/wic-income-eligibility-guidelines.pdf
+OR,current,,2026.0,https://www.oregon.gov/oha/PH/HEALTHYPEOPLEFAMILIES/WIC/Pages/income.aspx,16,0,https://www.oregon.gov/oha/PH/HEALTHYPEOPLEFAMILIES/WIC/Pages/income.aspx
+PA,out of date,,2025.0,https://www.pa.gov/agencies/health/programs/maternal-health-and-infant-care/wic/income,5,6,https://www.pa.gov/agencies/health/programs/maternal-health-and-infant-care/wic/income
+RI,current,,2026.0,https://health.ri.gov/sites/g/files/xkgbur1006/files/publications/requirements/WICFederalIncomeGuidelines.pdf,16,0,https://health.ri.gov/sites/g/files/xkgbur1006/files/publications/requirements/WICFederalIncomeGuidelines.pdf
+SC,current,,2026.0,https://dph.sc.gov/sites/scdph/files/Library/00253-ENG-SPA-ML.pdf,16,0,https://dph.sc.gov/sites/scdph/files/Library/00253-ENG-SPA-ML.pdf
+SD,not found,,,,8,0,https://www.sd.gov/wic
+TN,current,,2026.0,https://www.tn.gov/health/wic.html,13,3,https://www.tn.gov/health/wic.html
+TX,current,,2026.0,https://texaswic.org/apply,16,0,https://texaswic.org/apply
+UT,current,,2026.0,https://wic.utah.gov/about/apply/,16,0,https://wic.utah.gov/about/apply/
+VT,not found,,,,14,0,https://www.healthvermont.gov/wic
+VA,current,,2026.0,https://www.vdh.virginia.gov/wic-participants/new-participants/,16,0,https://www.vdh.virginia.gov/wic-participants/new-participants/
+WA,current,,2026.0,https://doh.wa.gov/you-and-your-family/wic/wic-eligibility,16,0,https://doh.wa.gov/you-and-your-family/wic/wic-eligibility
+WV,current,,2026.0,https://dhhr.wv.gov/WIC/apply/Documents/2.06%20Income%20Eligibility%20Requirements%20Attachment%20%23%201%20Income%20Guidelines%20%20%281%29.pdf,16,0,https://dhhr.wv.gov/WIC/apply/Documents/2.06%20Income%20Eligibility%20Requirements%20Attachment%20%23%201%20Income%20Guidelines%20%20%281%29.pdf
+WI,current,,2026.0,https://www.dhs.wisconsin.gov/wic/apply.htm,16,0,https://www.dhs.wisconsin.gov/wic/apply.htm
+WY,current,,2026.0,https://health.wyo.gov/publichealth/wic/apply-for-wic/,14,2,https://health.wyo.gov/publichealth/wic/apply-for-wic/

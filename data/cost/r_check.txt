@@ -1,0 +1,5 @@
+R version 4.6.0 (2026-04-24)
+effect= 0.01241258439375
+clustered_se= 0.00598114153988
+without_controls=-0.07140952104174
+links_p= 0.42574715350371

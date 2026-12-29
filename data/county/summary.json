@@ -1,0 +1,37 @@
+{
+ "months": 72,
+ "rows": 4824,
+ "filled_rows": 128,
+ "counties": 67,
+ "types_add_up": 4696,
+ "pdfs_agree": 4696,
+ "pdfs_compared": 4696,
+ "usda_biggest_gap_percent": 0.0040080619302829135,
+ "usda_months": 24,
+ "scale": 0.9745740014918698,
+ "survey_check": {
+  "counties": 20,
+  "correlation": 0.9926147368895127,
+  "average_miss_percent": 24.21002149597537
+ },
+ "rural_counties": 48,
+ "plan": [
+  "Philadelphia",
+  "Allegheny",
+  "Lancaster",
+  "Montgomery",
+  "Delaware",
+  "Bucks",
+  "York",
+  "Berks",
+  "Washington",
+  "Schuylkill",
+  "Franklin",
+  "Butler"
+ ],
+ "plan_share": 0.557052817155019,
+ "plan_children": 98534.7235163391,
+ "biggest_share": 0.6163016222257255,
+ "biggest_rural": 0,
+ "steady_picks": 7
+}

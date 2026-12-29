@@ -1,0 +1,23 @@
+id,name,category,level,agency,info_url
+snap,Supplemental Nutrition Assistance Program (SNAP),Food,State,PA Department of Human Services,https://www.pa.gov/agencies/dhs/resources/snap
+wic,Women Infants and Children (WIC) income guidelines,Food,State,PA Department of Health,https://www.pa.gov/agencies/health/programs/maternal-health-and-infant-care/wic/income
+snap-federal,SNAP federal eligibility rules,Food,Federal,USDA,https://www.fna.usda.gov/snap/recipient/eligibility
+liheap,Low-Income Home Energy Assistance Program (LIHEAP),Energy,State,PA Department of Human Services,https://www.pa.gov/agencies/dhs/resources/liheap
+medicaid,Medicaid / Medical Assistance eligibility,Health,State,PA Department of Human Services,https://www.pa.gov/agencies/dhs/resources/medicaid/medicaid-general-eligibility
+chip,Children's Health Insurance Program (CHIP),Health,State,PA Department of Human Services,https://www.pa.gov/agencies/dhs/resources/chip
+pace,PACE and PACENET prescription assistance,Health,State,PA Department of Aging,https://www.pa.gov/agencies/aging/aging-programs-and-services/pace-program
+tanf,Temporary Assistance for Needy Families (TANF),Cash,State,PA Department of Human Services,https://www.pa.gov/services/dhs/apply-for-temporary-assistance-for-needy-families-tanf
+ccw,Child Care Works,Child care,State,PA Department of Human Services,https://www.pa.gov/agencies/dhs/resources/early-learning-child-care/child-care-works
+ptrr,Property Tax/Rent Rebate Program,Housing,State,PA Department of Revenue,https://www.pa.gov/agencies/revenue/ptrr
+homestead,Philadelphia Homestead Exemption,Housing,City,Philadelphia Department of Revenue,https://www.phila.gov/services/payments-assistance-taxes/taxes/property-and-real-estate-taxes/get-real-estate-tax-relief/get-the-homestead-exemption/
+loop,Longtime Owner Occupants Program (LOOP),Housing,City,Philadelphia Department of Revenue,https://www.phila.gov/services/payments-assistance-taxes/payment-plans-and-assistance-programs/income-based-programs-for-residents/apply-for-the-longtime-owner-occupants-program-loop/
+public-housing,Public Housing Program,Housing,Federal,HUD,https://www.hud.gov/helping-americans/public-housing
+tap,Philadelphia Tiered Assistance Program for water bills (TAP),Water,City,Philadelphia Water Department,https://cap.phila.gov/tap/
+water-care,Philadelphia water bill help,Water,City,Philadelphia Water Department,https://water.phila.gov/drops/assistance/
+lifeline,Lifeline phone and internet discount,Phone,Federal,USAC,https://www.usac.org/lifeline/
+eitc,Earned Income Tax Credit (EITC),Tax,Federal,IRS,https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit-eitc
+ctc,Child Tax Credit,Tax,Federal,IRS,https://www.irs.gov/credits-deductions/individuals/child-tax-credit-and-credit-for-other-dependents
+vita,Free tax preparation (VITA/TCE),Tax,Federal,IRS,https://www.irs.gov/individuals/free-tax-return-preparation-for-qualifying-taxpayers
+pell,Federal Pell Grant,Education,Federal,US Department of Education,https://studentaid.gov/understand-aid/types/grants/pell
+pa-state-grant,Pennsylvania State Grant Program,Education,State,PHEAA,https://www.pheaa.org/grants/state-grant-program
+energy-federal,Help with energy bills,Energy,Federal,USA.gov,https://www.usa.gov/help-with-energy-bills

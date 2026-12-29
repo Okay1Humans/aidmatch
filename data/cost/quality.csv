@@ -1,0 +1,10 @@
+check,found,expected,passed,note
+Pennsylvania microdata adds up to the official population,13078751.0,13078751.0,True,
+Connecticut microdata adds up to the official population,3675069.0,3675069.0,True,
+Homes with no matching children,0.0,0.0,True,
+Replicate weights per child,586960.0,586960.0,True,
+Counties in every year,67.0,67.0,True,
+"67 counties add up to the state SNAP total, July 2024",1988408.0,1988408.0,True,Rounding of up to one person per county is allowed.
+WIC yearly and monthly counts that disagree after adding tribal programs,0.0,0.0,True,"24 of 114 disagreed at first, the worst being Oklahoma at -25.9%. USDA's yearly state rows include tribal programs; the monthly ones don't."
+Income limits that failed to rise from 2025 to 2026,0.0,0.0,True,
+State count for July 2025 against Census for July 2024,1956135.0,1988408.0,True,"-1.6%. Different years and methods, so kept separate and never averaged."

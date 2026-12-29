@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pennsylvania's WIC page shows last year's limits | AidMatch</title>
+<meta name="description" content="Pennsylvania's WIC page shows expired income limits. Census data shows a larger problem: about 177,000 eligible children are not enrolled.">
+<meta property="og:title" content="Pennsylvania's WIC page still shows last year's income limits">
+<meta property="og:description" content="And about 177,000 eligible Pennsylvania children aren't in WIC at all.">
+<meta property="og:url" content="https://okay1humans.github.io/aidmatch/">
+<style>
+@font-face{font-family:Archivo;src:url(archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+:root{color-scheme:light;--ink:#111114;--soft:#5b5b61;--line:#c9c9ce;--blue:#1638e6;--gray:#9a9aa1;--wash:#eef0f3}
+*{box-sizing:border-box;margin:0}
+body{font:400 18px/1.55 Archivo,"Helvetica Neue",Arial,sans-serif;color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased}
+.w{max-width:1160px;margin:0 auto;padding:0 32px}
+header{border-bottom:3px solid var(--ink)}
+header .w{display:flex;justify-content:space-between;align-items:baseline;gap:24px;padding-top:16px;padding-bottom:14px;font-size:15px}
+header b{font-stretch:115%;font-weight:800;font-size:18px}
+a{color:var(--blue);text-underline-offset:3px;text-decoration-thickness:1px}
+a:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+h1{font-size:clamp(38px,5.1vw,66px);line-height:1;font-weight:800;font-stretch:108%;letter-spacing:-.025em;text-wrap:balance}
+h2{font-size:clamp(28px,3.3vw,42px);line-height:1.08;font-weight:750;font-stretch:104%;letter-spacing:-.018em;text-wrap:balance;max-width:19em}
+h3{font-size:19px;font-weight:700;line-height:1.3}
+p{max-width:36em}p+p{margin-top:.9em}
+.note{font-size:14.5px;line-height:1.5;color:var(--soft);max-width:44em}
+section.w{padding-top:88px}
+.hero{display:grid;grid-template-columns:1.05fr 1fr;gap:64px;padding-top:56px;align-items:start}
+.hero p{margin-top:26px;font-size:20px;line-height:1.5}
+.hero .note{font-size:14.5px;margin-top:20px}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+.limits th{font-size:14.5px;font-weight:600;text-align:right;padding:0 0 9px;border-bottom:2px solid var(--ink);line-height:1.25;vertical-align:bottom}
+.limits th:first-child,.limits td:first-child{text-align:left}
+.limits td{padding:9px 0;border-bottom:1px solid var(--line);text-align:right;font-size:19px;font-stretch:92%}
+.limits .old{color:var(--soft)}
+.limits .new{color:var(--blue);font-weight:700}
+.limits tr.on td{background:var(--wash)}
+.limits tr.on td:first-child{box-shadow:-10px 0 0 var(--wash)}.limits tr.on td:last-child{box-shadow:10px 0 0 var(--wash)}
+.try{margin-top:26px;font-size:18px;line-height:1.5}
+.try select{font:inherit;font-weight:700;border:0;border-bottom:2px solid var(--ink);background:none;padding:0 2px;color:inherit}
+.try output{font-weight:700;font-variant-numeric:tabular-nums}
+.try input{display:block;width:100%;margin:16px 0 14px;accent-color:var(--blue);height:24px}
+.ans{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.ans div{border-top:2px solid var(--ink);padding-top:8px;font-size:15.5px;line-height:1.4}
+.ans strong{display:block;font-size:21px}
+.ans .yes{color:var(--blue)}
+.two{display:grid;grid-template-columns:5fr 7fr;gap:64px;margin-top:34px;align-items:start}
+.two.flip{grid-template-columns:7fr 5fr}
+svg{display:block;width:100%;height:auto;overflow:visible;font-family:inherit}
+svg text{fill:var(--ink);font-size:15px}svg .s{fill:var(--soft);font-size:13.5px}svg .b{font-weight:700}
+figcaption{margin-top:12px}
+.band{background:var(--blue);color:#fff;margin-top:84px;padding:64px 0 68px}
+.band h2{max-width:16em}.band p{margin-top:22px;font-size:20px}
+.band .note{color:#fff;font-size:15px;margin-top:20px}
+.do{margin-top:30px;border-top:2px solid var(--ink)}
+.do>div{display:grid;grid-template-columns:3fr 5fr 4fr;gap:32px;padding:20px 0;border-bottom:1px solid var(--line)}
+.do p{font-size:17px}.do p.note{font-size:15px;margin:2px 0 0}
+.map{display:grid;grid-template-columns:repeat(11,1fr);gap:4px;max-width:640px}
+.map span{aspect-ratio:1;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:600;background:#dfe3ea}
+.map .old{background:var(--blue);color:#fff}
+.map .no{background:none;border:1px solid var(--line);color:var(--soft)}
+.key{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:16px;font-size:15px}
+.key i{display:inline-block;width:14px;height:14px;margin-right:7px;vertical-align:-1px;background:#dfe3ea}
+.key .old{background:var(--blue)}.key .no{background:none;border:1px solid var(--gray)}
+.plain td,.plain th{text-align:left;padding:10px 18px 10px 0;border-bottom:1px solid var(--line);font-size:16px;vertical-align:top}
+.plain th{font-weight:600;border-bottom:2px solid var(--ink)}
+.plain .n{text-align:right;padding-right:0;white-space:nowrap}
+.scroll{overflow-x:auto}
+ul{padding-left:1.1em;max-width:40em}li+li{margin-top:.45em}
+.plan{display:grid;grid-template-columns:7fr 4fr;gap:56px;margin-top:34px;align-items:start}
+.plan path{fill:#dfe3ea;stroke:#fff;stroke-width:1.6;cursor:pointer}.plan path.on{fill:var(--blue)}.plan path.on.r{fill:#6c80ee}.plan path:focus-visible{outline:none;stroke:var(--ink);stroke-width:4}.plan path.sel{stroke:var(--ink);stroke-width:3}
+.plan label{display:block;font-size:17px;margin-bottom:18px}.plan label output{font-weight:700}.plan input{display:block;width:100%;height:26px;accent-color:var(--blue);margin-top:4px}
+.plan .big{font-size:46px;font-weight:800;font-stretch:108%;letter-spacing:-.02em;line-height:1;margin-top:8px}
+.plan ol{padding:0;list-style:none;columns:2;column-gap:24px;font-size:15.5px;margin-top:18px;border-top:1px solid var(--line);padding-top:12px}.plan li{margin:0 0 3px;break-inside:avoid}.plan li.r::after{content:" rural";color:var(--soft);font-size:13.5px}
+footer{margin-top:96px;border-top:3px solid var(--ink);padding:26px 0 56px;font-size:15.5px}
+#tip{position:fixed;pointer-events:none;background:var(--ink);color:#fff;font-size:14px;line-height:1.35;padding:7px 10px;max-width:240px;opacity:0;z-index:5}
+@media(max-width:860px){.w{padding:0 20px}body{font-size:17px}.hero,.two,.two.flip,.plan{grid-template-columns:minmax(0,1fr);gap:34px}.hero{padding-top:34px}section.w{padding-top:64px}
+.do>div{grid-template-columns:minmax(0,1fr);gap:6px}.map{gap:3px}.map span{font-size:11px}header .w{flex-wrap:wrap}.limits td{font-size:17px}svg text{font-size:17px}svg .s{font-size:16px}#rank{width:900px}}
+</style>
+</head>
+<body>
+<header><div class="w"><b>AidMatch</b><span>Checking public benefits information, December 29, 2026</span></div></header>
+<main>
+<div class="w hero">
+  <div>
+    <h1>Pennsylvania's WIC page still shows last year's income limits.</h1>
+    <p>WIC pays for food for babies, young children and mothers. Its limits went up on July 1, 2026. Six months later, the state's page tells some families they earn too much when they don't.</p>
+    <p>That's easy to fix. Working out what it costs turned up a much larger problem.</p>
+    <p class="note"><a href="https://www.pa.gov/agencies/health/programs/maternal-health-and-infant-care/wic/income">See the state's page</a> and <a href="https://www.fna.usda.gov/wic/fr-042926">the federal update</a>. The page may have been fixed since it was checked.</p>
+  </div>
+  <div>
+    <table class="limits"><thead><tr><th>People in<br>the home</th><th>Posted by the state<br>(ended June 30)</th><th>In force now</th></tr></thead><tbody id="rows"></tbody></table>
+    <div class="try">
+      <label>A family of <select id="size" aria-label="People in the home"></select></label> earning <output id="pay"></output> a year
+      <input id="inc" type="range" step="100" aria-label="Yearly income">
+      <div class="ans" aria-live="polite"><div>The posted table says<strong id="a1"></strong></div><div>The real limit says<strong id="a2"></strong></div></div>
+    </div>
+  </div>
+</div>
+
+<section class="w">
+  <h2>The old table affects about 1,800 children.</h2>
+  <div class="two">
+    <div>
+      <p>These are children under 5 whose families earn more than the old limit but not more than the new one, and who don't already qualify through Medicaid or SNAP.</p>
+      <p id="gapText"></p>
+      <p>Nobody knows how many parents read the old table and gave up. If every one of them had, the lost food benefits would be about <span id="gapMax"></span> over six months. If one in ten had, it would be about <span id="gapTen"></span>.</p>
+    </div>
+    <figure><svg id="curve" viewBox="0 0 640 330" role="img" aria-label="Number of children by family income compared with the WIC limit"></svg>
+      <figcaption class="note">Pennsylvania children under 5 without Medicaid or SNAP in the home, by family income. The blue slice is the gap between the two tables. Census 2024 household records, with incomes raised for inflation.</figcaption></figure>
+  </div>
+</section>
+
+<section class="w">
+  <h2>About 177,000 eligible children aren't in WIC at all.</h2>
+  <div class="two flip">
+    <figure><svg id="squares" viewBox="0 0 640 400" role="img" aria-label="Two squares drawn to scale: 1,800 children affected by the old table and 177,000 eligible children not enrolled"></svg></figure>
+    <div>
+      <p>The same Census records show about 316,000 Pennsylvania children under 5 who appear to qualify. About 139,000 are enrolled.</p>
+      <p>That's 44%. USDA's own estimate for 2023, made a different way, is 67.5% for babies and 36.7% for ages 1 to 4, so the two agree.</p>
+      <p>One advocacy fact sheet says 58%. It uses a state count of eligible people without explaining how it was made. The choice that matters is whether to count families who qualify through Medicaid or SNAP. Leave them out and Connecticut would have more children enrolled than eligible, so they're counted here, as they are by USDA.</p>
+      <p class="note">The estimate of children not enrolled runs from <span id="neLow"></span> to <span id="neHigh"></span> (95% interval, survey error only).</p>
+    </div>
+  </div>
+</section>
+
+<section class="w">
+  <h2>Pennsylvania reaches babies. It misses older children.</h2>
+  <div class="two">
+    <div>
+      <p>Two in three eligible babies are enrolled. Among 4-year-olds it's one in six. Enrollment is lower for older children everywhere, but Pennsylvania trails the country at every age.</p>
+      <p>Families have to prove they still qualify, and the food package changes when a baby turns one. Either could be a reason. These figures compare children of different ages in one year, so they can't prove it.</p>
+    </div>
+    <figure><svg id="ages" viewBox="0 0 640 360" role="img" aria-label="Share of eligible children enrolled in WIC by age, Pennsylvania and the United States"></svg>
+      <figcaption class="note">Share of eligible children enrolled, 2023. Source: USDA, WIC eligibility and program reach, table D.10.</figcaption></figure>
+  </div>
+</section>
+
+<div class="band"><div class="w">
+  <h2>Matching the national rate would add about 37,000 children.</h2>
+  <p>That would bring Pennsylvania families roughly $33 million a year in food, at the state's average cost of <span id="cost"></span> per person each month.</p>
+  <p class="note">This applies the national enrollment rate at each age to Pennsylvania's eligible children. It's a target for planning, not a forecast.</p>
+</div></div>
+
+<section class="w">
+  <h2>Where to start: a few counties hold most of the children.</h2>
+  <p style="margin-top:22px;max-width:44em">Choose how many counties a pilot can cover, and how many must be rural. The planner picks the counties with the most eligible children who aren't enrolled.</p>
+  <div class="plan">
+    <div><svg id="pa" role="group" aria-label="Map of Pennsylvania counties. Picked counties are blue."></svg>
+      <p class="note" id="cinfo" aria-live="polite" style="margin-top:14px;min-height:3em"></p></div>
+    <div>
+      <label>Counties in the pilot: <output id="nOut"></output><input id="nC" type="range" min="1" max="30" value="12"></label>
+      <label>At least this many rural: <output id="rOut"></output><input id="nR" type="range" min="0" max="12" value="4"></label>
+      <p style="font-size:16px">These counties are home to</p><p class="big" id="reach" style="margin-top:2px"></p><p id="reach2" style="margin-top:8px;font-size:16.5px"></p>
+      <ol id="picks"></ol>
+    </div>
+  </div>
+  <div class="two" style="margin-top:48px">
+    <div><h3>What the rural rule costs</h3><p style="margin-top:8px">Pennsylvania's 12 most populated counties hold 62% of the children who qualify but aren't enrolled. None of the 12 is rural. Requiring four rural counties lowers that to 56%. That's a choice for people to make, not a formula.</p></div>
+    <div><h3>Read a low rate with care</h3><p style="margin-top:8px">Lancaster enrolls about 30% of eligible children, one of the lowest rates. It also has a large Amish community, and many Amish families turn down government aid. A low rate shows where to ask questions, not who to blame.</p></div>
+  </div>
+</section>
+
+<section class="w">
+  <h2>Across the country, about 3.9 million eligible children aren't in WIC.</h2>
+  <div class="two" style="grid-template-columns:minmax(0,1fr);gap:26px">
+    <p style="max-width:46em">The same method, run on 3.4 million Census records from every state, puts national enrollment at 57% of eligible children under 5. Pennsylvania's rate is the fourth lowest. Allowing for survey error, it sits somewhere from second to twelfth.</p>
+    <figure><div class="scroll"><svg id="rank" viewBox="-14 0 1114 400" role="img" aria-label="Estimated share of eligible children enrolled in WIC, by state, lowest to highest"></svg></div>
+      <figcaption class="note">Estimated share of eligible children under 5 enrolled in WIC, fiscal year 2026, lowest to highest. Lines show 95% survey error. Tribal programs are counted with the state they are in.</figcaption></figure>
+  </div>
+  <div class="two">
+    <div><h3>Does the method hold up?</h3>
+      <p style="margin-top:8px">USDA publishes its own rates, most recently for 2023. The two sets of estimates differ by 4.5 points on average, and 34 of 51 are within 5 points.</p>
+      <p>They don't match exactly. The years are different, small states have few surveyed children, and USDA adjusts for things this method doesn't.</p>
+      <p>If every state below the top quarter reached that level, 59%, about 407,000 more children would have WIC.</p></div>
+    <figure><svg id="agree" viewBox="0 0 640 420" role="img" aria-label="This study's enrollment rates compared with USDA's, one dot per state"></svg>
+      <figcaption class="note">One dot per state. On the line, the two agree. USDA's infant and child rates are combined using each state's mix of ages.</figcaption></figure>
+  </div>
+</section>
+
+<section class="w">
+  <h2>What to do about it</h2>
+  <div class="do">
+    <div><h3>State WIC office</h3><p>Replace the income table, and set a reminder for every July 1.</p><p class="note">Costs almost nothing. Removes a wrong answer for about 1,800 children.</p></div>
+    <div><h3>Local clinics</h3><p>Contact families in the two months before a child's first birthday, and again before the second.</p><p class="note">Enrollment is 12 points lower at age 1 than for babies, and 13 points lower again at age 2. Try it in a few clinics first and compare.</p></div>
+    <div><h3>Food banks and libraries</h3><p>Tell parents of 2- to 4-year-olds that WIC isn't only for babies.</p><p class="note">Ages 2 to 4 make up about 21,700 of those 37,000 children.</p></div>
+  </div>
+</section>
+
+<section class="w">
+  <h2>Connecticut's limits are out of date too.</h2>
+  <div class="two flip">
+    <div><div class="map" id="map"></div>
+      <div class="key"><span><i></i>This year's limits, 41</span><span><i class="old"></i>Last year's limits, 2</span><span><i class="no"></i>Couldn't be read, 8</span></div></div>
+    <div>
+      <p>AidMatch visited all 50 state programs and DC, and looked for the exact dollar amounts that belong to each year.</p>
+      <p>It also checked <span id="lnk"></span> links on 53 help pages run by 31 Pennsylvania groups. <span id="brk"></span> were flagged as broken. In a random sample opened by browser, 26 of 28 flagged links really were.</p>
+      <p>Links to government sites broke about as often as the rest (9% and 11%), so the difference is no larger than chance would produce.</p>
+    </div>
+  </div>
+</section>
+
+<section class="w">
+  <h2>When two official numbers disagreed</h2>
+  <div class="two">
+    <div>
+      <p>USDA publishes WIC enrollment by month and by year. For Oklahoma in 2025, the two were 26% apart.</p>
+      <p>The yearly figure includes nine tribal programs that the monthly file lists separately. Adding them back closed the gap to the person. The same rule fixed all <span id="recN"></span> mismatches in the files.</p>
+    </div>
+    <figure><svg id="okla" viewBox="0 0 640 190" role="img" aria-label="Oklahoma WIC enrollment: monthly file plus tribal programs equals the yearly file"></svg></figure>
+  </div>
+</section>
+
+<section class="w">
+  <h2>What didn't work</h2>
+  <div class="two">
+    <div>
+      <h3>Forecasting enrollment</h3>
+      <p style="margin-top:8px">For SNAP by county, a regression on past growth and unemployment missed by 3.9% on average. Assuming nothing would change missed by 3.3%. The simple guess won in 9 of 11 years.</p>
+      <p>A newer model for WIC did 5% better than that guess across states, which could be luck. Tried unchanged on 36 Pennsylvania counties, it did 5% worse. It isn't used here.</p>
+      <p>Statewide SNAP enrollment also fell 12% in a year, which neither approach would have seen coming.</p>
+      <p>Forecast ranges meant to hold 90% of the time held 84% of the time. The worst year was 2018, at 67%.</p>
+    </div>
+    <div>
+      <h3>A result that flipped</h3>
+      <p style="margin-top:8px">Compare counties directly and higher unemployment goes with <em>lower</em> SNAP enrollment. That's because Pennsylvania's high-unemployment counties tend to be small.</p>
+      <figure style="margin-top:20px"><svg id="flip" viewBox="0 0 640 190" role="img" aria-label="Effect of one point of unemployment on SNAP enrollment, with and without controls"></svg></figure>
+      <p style="margin-top:14px">Follow each county over time and it reverses: one more point of unemployment goes with about 1.2% more people on SNAP. The range is wide, 0.1% to 2.4%.</p>
+    </div>
+  </div>
+</section>
+
+<section class="w">
+  <h2>How it was done</h2>
+  <div class="two">
+    <div>
+      <p>One SQL database holds the Pennsylvania, USDA, labor and link data. Its estimates come from queries that use the Census Bureau's 80 replicate weights to measure survey error.</p>
+      <p>The main regression and link test were run again in R, with the same answers.</p>
+      <h3 style="margin-top:28px">Limits</h3>
+      <ul style="margin-top:8px;font-size:16.5px">
+        <li>Census asks about yearly income. WIC can use current income, so some families are misplaced.</li>
+        <li>"Household" in the survey isn't always the same as a WIC family.</li>
+        <li>Household records are from 2024 and enrollment is from 2026.</li>
+        <li>Only 23 surveyed children fall in the gap, so the 1,800 comes from a smoothed income curve. A direct count gives 2,000, with much more error.</li>
+        <li>Census has no county count of WIC-eligible children. County figures combine local income data with statewide odds of qualifying. In 20 counties large enough to check, they track direct survey estimates closely (correlation 0.99) but differ by 24% on average.</li>
+        <li>The state left cells blank for tiny counties in 128 of 4,824 county-months. Those were filled from another state report.</li>
+        <li>The groups whose links were checked were chosen by hand.</li>
+      </ul>
+    </div>
+    <div class="scroll"><table class="plain"><thead><tr><th>Source</th><th>Used for</th><th class="n">Rows</th></tr></thead><tbody id="src"></tbody></table></div>
+  </div>
+</section>
+</main>
+<footer><div class="w"><p>AidMatch is a project by Anna Lin. <a href="https://github.com/Okay1Humans/aidmatch">See the code and data</a>. Code and analysis were produced with an AI assistant, Claude. It isn't connected to any government agency, and it can't tell you whether you qualify. For that, call Pennsylvania WIC at 1-800-942-9467.</p></div></footer>
+<div id="tip" role="status"></div>
+<script>
+const D=/*DATA*/null;
+const $=i=>document.getElementById(i),N=n=>Math.round(n).toLocaleString('en-US'),pa=D.cost.states.Pennsylvania;
+const near=(n,s)=>N(Math.round(n/s)*s),usd=(n,s)=>'$'+near(n,s);
+const lim=(a,b,n)=>Math.ceil(+(1.85*(a+b*(n-1))).toFixed(6)),OLD=n=>lim(15650,5500,n),NEW=n=>lim(15960,5680,n);
+const S=(p,t,a,x)=>{const e=document.createElementNS('http://www.w3.org/2000/svg',t);for(const k in a)e.setAttribute(k,a[k]);if(x!=null)e.textContent=x;p.append(e);return e};
+const tip=(e,h)=>{e.addEventListener('pointermove',v=>{const t=$('tip');t.textContent=h;t.style.opacity=1;t.style.left=Math.min(v.clientX+14,innerWidth-250)+'px';t.style.top=v.clientY+16+'px'});e.addEventListener('pointerleave',()=>$('tip').style.opacity=0)};
+const INK='#111114',BLUE='#1638e6',GRAY='#9a9aa1',LINE='#c9c9ce';
+
+for(let n=1;n<=8;n++){const r=$('rows').insertRow();r.id='r'+n;r.innerHTML=`<td>${n}</td><td class="old">$${N(OLD(n))}</td><td class="new">$${N(NEW(n))}</td>`;$('size').add(new Option(n,n))}
+function show(reset){const n=+$('size').value,i=$('inc');if(reset){i.min=Math.round(OLD(n)*.9/100)*100;i.max=Math.round(NEW(n)*1.07/100)*100;i.value=Math.round((OLD(n)+NEW(n))/200)*100}
+ const v=+i.value;$('pay').textContent='$'+N(v);[[OLD(n),'a1'],[NEW(n),'a2']].forEach(([l,id])=>{const ok=v<=l;$(id).textContent=ok?'Within the limit':'Earns too much';$(id).className=ok?'yes':''});
+ for(let k=1;k<=8;k++)$('r'+k).className=k==n?'on':''}
+$('size').value=4;$('size').onchange=()=>show(true);$('inc').oninput=()=>show(false);show(true);
+
+const sm=pa.smooth,put=p=>pa.scenarios.find(s=>s.put_off==p).middle;
+$('gapText').textContent=`The estimate is ${near(sm.estimate,100)}, and survey error puts it between ${near(sm.estimate-1.96*sm.se,100)} and ${near(sm.estimate+1.96*sm.se,100)}.`;
+$('gapMax').textContent=usd(put(1),10000);$('gapTen').textContent=usd(put(.1),1000);
+$('neLow').textContent=near(pa.not_enrolled.children.low,1000);$('neHigh').textContent=near(pa.not_enrolled.children.high,1000);
+$('cost').textContent='$'+pa.monthly_cost.toFixed(2);$('lnk').textContent=N(D.links.links_checked);$('brk').textContent=Math.round(100*D.links.share)+'%';$('recN').textContent=D.cost.reconcile.before;
+
+{const s=$('curve'),c=D.curve.filter(p=>p[0]>=.1),m=Math.max(...c.map(p=>p[1])),X=v=>20+v/4*600,Y=v=>280-v/m*230;
+ const path=p=>p.map((q,i)=>(i?'L':'M')+X(q[0]).toFixed(1)+' '+Y(q[1]).toFixed(1)).join('');
+ S(s,'path',{d:path(c)+`L${X(4)} 280L${X(c[0][0])} 280Z`,fill:'#dfe3ea'});
+ const at=v=>{const t=(v-c[0][0])/.025,i=Math.min(Math.floor(t+1e-9),c.length-2),f=t-i;return c[i][1]*(1-f)+c[i+1][1]*f};
+ const b=S(s,'path',{d:`M${X(sm.cut)} 280L${X(sm.cut)} ${Y(at(sm.cut))}L${X(1)} ${Y(at(1))}L${X(1)} 280Z`,fill:BLUE});
+ S(s,'path',{d:path(c),fill:'none',stroke:INK,'stroke-width':2});S(s,'line',{x1:20,x2:620,y1:280,y2:280,stroke:INK});
+ [[0,'$0'],[1,'WIC limit'],[2,'2 times'],[3,'3 times'],[4,'4 times']].forEach(([v,t])=>S(s,'text',{x:X(v),y:302,class:'s','text-anchor':v==0?'start':v==4?'end':'middle'},t));
+ S(s,'line',{x1:X(1)-2,y1:Y(at(1))-4,x2:X(1)-2,y2:26,stroke:BLUE});S(s,'text',{x:X(1)-10,y:26,class:'b','text-anchor':'end',style:'fill:'+BLUE},'About 1,800 children');}
+
+{const s=$('squares'),big=pa.not_enrolled.children.middle,L=380,l=L*Math.sqrt(sm.estimate/big);
+ S(s,'rect',{x:0,y:10,width:L,height:L,fill:'#dfe3ea'});S(s,'rect',{x:L+36,y:10+L-l,width:l,height:l,fill:BLUE});
+ S(s,'text',{x:20,y:52,class:'b',style:'font-size:30px'},'177,000');S(s,'text',{x:20,y:78},'eligible children not enrolled');
+ S(s,'text',{x:L+36+l+14,y:L-22,class:'b',style:'font-size:22px'},'1,800');S(s,'text',{x:L+36+l+14,y:L-2},'affected by');S(s,'text',{x:L+36+l+14,y:L+17},'the old table')}
+
+{const s=$('ages'),X=i=>70+i*112,Y=v=>300-v*2.95;[0,25,50,75].forEach(v=>{S(s,'line',{x1:40,x2:530,y1:Y(v),y2:Y(v),stroke:v?LINE:INK});S(s,'text',{x:32,y:Y(v)+5,class:'s','text-anchor':'end'},v+(v==75?'%':''))});
+ ['Under 1','1','2','3','4'].forEach((t,i)=>S(s,'text',{x:X(i),y:325,class:'s','text-anchor':'middle'},t));S(s,'text',{x:X(2),y:350,class:'s','text-anchor':'middle'},"Child's age");
+ [[2,GRAY,'United States'],[1,BLUE,'Pennsylvania']].forEach(([k,c,name])=>{S(s,'path',{d:D.cover.map((r,i)=>(i?'L':'M')+X(i)+' '+Y(r[k])).join(''),fill:'none',stroke:c,'stroke-width':k==1?4:2.5});
+  D.cover.forEach((r,i)=>{S(s,'circle',{cx:X(i),cy:Y(r[k]),r:k==1?6:4.5,fill:c,stroke:'#fff','stroke-width':2});const h=S(s,'circle',{cx:X(i),cy:Y(r[k]),r:18,fill:'transparent'});tip(h,`${name}, ${i?'age '+i:'under 1'}: ${r[k]}%`);
+   if(i==0||i==4)S(s,'text',{x:X(i),y:Y(r[k])+(k==1?27:-14),class:'b','text-anchor':'middle'},Math.floor(r[k]+.5)+'%')});
+  const e=D.cover[4][k];S(s,'text',{x:X(4)+20,y:Y(e)+5,class:k==1?'b':''},name)})}
+
+{const at={AK:[0,0],ME:[0,10],VT:[1,9],NH:[1,10],WA:[2,0],ID:[2,1],MT:[2,2],ND:[2,3],MN:[2,4],IL:[2,5],WI:[2,6],MI:[2,7],NY:[2,8],RI:[2,9],MA:[2,10],OR:[3,0],NV:[3,1],WY:[3,2],SD:[3,3],IA:[3,4],IN:[3,5],OH:[3,6],PA:[3,7],NJ:[3,8],CT:[3,9],CA:[4,0],UT:[4,1],CO:[4,2],NE:[4,3],MO:[4,4],KY:[4,5],WV:[4,6],VA:[4,7],MD:[4,8],DE:[4,9],AZ:[5,1],NM:[5,2],KS:[5,3],AR:[5,4],TN:[5,5],NC:[5,6],SC:[5,7],DC:[5,8],OK:[6,3],LA:[6,4],MS:[6,5],AL:[6,6],GA:[6,7],HI:[7,0],TX:[7,3],FL:[7,8]};
+ for(const k in at){const e=document.createElement('span'),r=D.states[k];e.textContent=k;e.style.gridRow=at[k][0]+1;e.style.gridColumn=at[k][1]+1;if(r=='out of date')e.className='old';else if(r!='current')e.className='no';tip(e,k+': '+(r=='current'?"this year's limits":r=='out of date'?"last year's limits":"couldn't be read"));$('map').append(e)}}
+
+{const s=$('okla'),o=D.oklahoma,k=600/o.yearly,a=o.monthly*k;S(s,'text',{x:0,y:16},'Monthly file');S(s,'rect',{x:0,y:26,width:a,height:38,fill:'#dfe3ea'});S(s,'rect',{x:a+2,y:26,width:600-a-2,height:38,fill:BLUE});
+ S(s,'text',{x:12,y:51,class:'b'},N(o.monthly)+' state program');S(s,'text',{x:a+14,y:51,class:'b',style:'fill:#fff'},N(o.yearly-o.monthly)+' tribal');
+ S(s,'text',{x:0,y:108},'Yearly file');S(s,'rect',{x:0,y:118,width:600,height:38,fill:INK});S(s,'text',{x:12,y:143,class:'b',style:'fill:#fff'},N(o.yearly))}
+
+{const s=$('flip'),e=D.cost.county_effect,X=v=>470+v*52,row=(y,t,v,lo,hi,c)=>{S(s,'text',{x:0,y:y-16},t);if(lo!=null)S(s,'line',{x1:X(lo),x2:X(hi),y1:y,y2:y,stroke:c,'stroke-width':3});S(s,'circle',{cx:X(v),cy:y,r:7,fill:c});S(s,'text',{x:X(lo!=null?hi:v)+14,y:y+5,class:'b'},(v>0?'+':'−')+Math.abs(v).toFixed(1)+'%')};
+ S(s,'line',{x1:X(0),x2:X(0),y1:14,y2:160,stroke:INK});S(s,'text',{x:X(0),y:180,class:'s','text-anchor':'middle'},'No change');
+ row(52,'Counties compared directly',e.without_controls*100,null,null,GRAY);row(124,'Same county over time',e.effect*100,e.low*100,e.high*100,BLUE)}
+
+
+{const s=$('rank'),d=[...D.national].sort((a,b)=>a.rate-b.rate),X=i=>52+i*20.6,Y=v=>350-(v-.3)*560;
+ [.4,.6,.8].forEach(v=>{S(s,'line',{x1:40,x2:1092,y1:Y(v),y2:Y(v),stroke:LINE});S(s,'text',{x:32,y:Y(v)+5,class:'s','text-anchor':'end'},v*100+'%')});
+ d.forEach((r,i)=>{const p=r.state=='PA',c=p?BLUE:GRAY,lo=r.rate-1.96*r.rate_se,hi=r.rate+1.96*r.rate_se;S(s,'line',{x1:X(i),x2:X(i),y1:Y(lo),y2:Y(hi),stroke:c,'stroke-width':p?3:1.5});S(s,'circle',{cx:X(i),cy:Y(r.rate),r:p?7:4.5,fill:p?BLUE:INK});
+  S(s,'text',{x:X(i),y:376,class:p?'b':'s','text-anchor':'middle',style:'font-size:11.5px'+(p?';fill:'+BLUE:'')},r.state);const h=S(s,'rect',{x:X(i)-10,y:20,width:20,height:365,fill:'transparent'});tip(h,`${r.name}: ${(r.rate*100).toFixed(0)}% enrolled (${(lo*100).toFixed(0)} to ${(hi*100).toFixed(0)}%). About ${near(r.missing,1000)} eligible children are not.`)});
+ S(s,'text',{x:X(3),y:Y(.62),class:'b',style:'fill:'+BLUE},'Pennsylvania, 44%');S(s,'line',{x1:X(3),x2:X(3),y1:Y(.61),y2:Y(.49),stroke:BLUE})}
+{const s=$('agree'),X=v=>60+(v-.35)*1150,Y=v=>370-(v-.35)*740;S(s,'line',{x1:X(.35),y1:Y(.35),x2:X(.8),y2:Y(.8),stroke:LINE,'stroke-width':2});
+ [.4,.5,.6,.7,.8].forEach(v=>{S(s,'text',{x:X(v),y:394,class:'s','text-anchor':'middle'},v*100+'%');S(s,'text',{x:48,y:Y(v)+5,class:'s','text-anchor':'end'},v*100+'%')});
+ S(s,'text',{x:X(.8),y:414,class:'s','text-anchor':'end'},'USDA, 2023');S(s,'text',{x:0,y:16,class:'s'},'This study, 2026');
+ D.national.forEach(r=>{const p=r.state=='PA',c=S(s,'circle',{cx:X(r.usda_rate),cy:Y(r.rate),r:p?8:5.5,fill:p?BLUE:INK,stroke:'#fff','stroke-width':1.5});tip(c,`${r.name}: ${(r.rate*100).toFixed(0)}% here, ${(r.usda_rate*100).toFixed(0)}% from USDA`);
+  if(['PA','VT','CA','DE','GA'].includes(r.state))S(s,'text',{x:X(r.usda_rate)+(p||r.state=='CA'?0:12),y:Y(r.rate)+(p?30:r.state=='CA'?-14:5),class:p?'b':'s','text-anchor':p||r.state=='CA'?'middle':'start'},r.name)})}
+
+
+{const s=$('pa'),C=D.county,P={};s.setAttribute('viewBox',`0 0 962 ${D.shapes.height+2}`);
+ const pct=v=>Math.round(v*100),info=c=>{Object.values(P).forEach(p=>p.classList.remove('sel'));P[c.fips].classList.add('sel');$('cinfo').textContent=c.eligible<300?`${c.county} County: too few young children for a reliable estimate.`:`${c.county} County: about ${near(c.eligible,100)} children qualify and ${near(c.enrolled,10)} are enrolled, or ${pct(c.rate)}% (${pct(c.rate_low)} to ${Math.min(100,pct(c.rate_high))}%).`};
+ C.forEach(c=>{const p=P[c.fips]=S(s,'path',{d:D.shapes.paths[c.fips],tabindex:0,role:'button','aria-label':c.county+' County'});p.onclick=()=>info(c);p.onkeydown=e=>{if(e.key=='Enter'||e.key==' '){e.preventDefault();info(c)}};tip(p,`${c.county}: about ${near(c.not_enrolled,c.not_enrolled<1000?10:100)} not enrolled`)});
+ const all=C.reduce((a,c)=>a+c.not_enrolled,0),byNeed=[...C].sort((a,b)=>b.not_enrolled-a.not_enrolled);
+ window.plan=(n,r)=>{const a=byNeed.filter(c=>c.rural).slice(0,r);return [...a,...byNeed.filter(c=>!a.includes(c)).slice(0,n-a.length)].sort((x,y)=>y.not_enrolled-x.not_enrolled)};
+ const draw=()=>{const n=+$('nC').value;$('nR').max=Math.min(12,n);const r=Math.min(+$('nR').value,n),k=plan(n,r),t=k.reduce((a,c)=>a+c.not_enrolled,0);$('nOut').textContent=n;$('rOut').textContent=r;
+  C.forEach(c=>{const p=P[c.fips],sel=p.classList.contains('sel');p.setAttribute('class',(k.includes(c)?'on'+(c.rural?' r':''):'')+(sel?' sel':''))});
+  $('reach').textContent=near(t,100);$('reach2').textContent=`children, ${pct(t/all)}% of those in the state who qualify but aren't enrolled`;$('picks').innerHTML='';k.forEach(c=>{const l=document.createElement('li');l.textContent=c.county;if(c.rural)l.className='r';$('picks').append(l)})};
+ $('nC').oninput=$('nR').oninput=draw;draw();$('cinfo').textContent='Select a county to see its numbers. Dark blue counties are picked. Lighter blue ones are picked and rural.'}
+
+const T=D.cost.tables;[['Census person records, every state, 2024','National estimate',D.summary.people_read],['Young children in PA and CT, 2024','Who qualifies, by age and income',T.child],['Census replicate weights','Survey error',T.child_weight],['USDA monthly WIC files','Enrollment and food cost',T.wic_month],['USDA yearly WIC files','Cross-check',T.wic_year],['Census and labor data by county, 2010 to 2024','SNAP study',T.county_year],['Pennsylvania county WIC reports, 72 months','County planner',D.countySummary.rows],['Links on 53 public pages','Link check',T.link_check]].forEach(r=>{const t=$('src').insertRow();t.innerHTML=`<td>${r[0]}</td><td>${r[1]}</td><td class="n">${N(r[2])}</td>`});
+</script>
+</body></html>
