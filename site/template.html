@@ -69,8 +69,8 @@ figcaption{margin-top:12px}
 ul{padding-left:1.1em;max-width:40em}li+li{margin-top:.45em}
 .plan{display:grid;grid-template-columns:7fr 4fr;gap:56px;margin-top:34px;align-items:start}
 .plan path{fill:#dfe3ea;stroke:#fff;stroke-width:1.6;cursor:pointer}.plan path.on{fill:var(--blue)}.plan path.on.r{fill:#6c80ee}.plan path:focus-visible{outline:none;stroke:var(--ink);stroke-width:4}.plan path.sel{stroke:var(--ink);stroke-width:3}
-.plan label{display:block;font-size:17px;margin-bottom:18px}.plan label output{font-weight:700}.plan input{display:block;width:100%;height:26px;accent-color:var(--blue);margin-top:4px}
-.plan .big{font-size:46px;font-weight:800;font-stretch:108%;letter-spacing:-.02em;line-height:1;margin-top:8px}
+.plan label,.trial label{display:block;font-size:17px;margin-bottom:18px}.plan label output,.trial label output{font-weight:700}.plan input,.trial input{display:block;width:100%;height:26px;accent-color:var(--blue);margin-top:4px}
+.big{font-size:46px;font-weight:800;font-stretch:108%;letter-spacing:-.02em;line-height:1;margin-top:8px}
 .plan ol{padding:0;list-style:none;columns:2;column-gap:24px;font-size:15.5px;margin-top:18px;border-top:1px solid var(--line);padding-top:12px}.plan li{margin:0 0 3px;break-inside:avoid}.plan li.r::after{content:" rural";color:var(--soft);font-size:13.5px}
 footer{margin-top:96px;border-top:3px solid var(--ink);padding:26px 0 56px;font-size:15.5px}
 #tip{position:fixed;pointer-events:none;background:var(--ink);color:#fff;font-size:14px;line-height:1.35;padding:7px 10px;max-width:240px;opacity:0;z-index:5}
@@ -121,6 +121,19 @@ footer{margin-top:96px;border-top:3px solid var(--ink);padding:26px 0 56px;font-
       <p>One advocacy fact sheet says 58%. It uses a state count of eligible people without explaining how it was made. The choice that matters is whether to count families who qualify through Medicaid or SNAP. Leave them out and Connecticut would have more children enrolled than eligible, so they're counted here, as they are by USDA.</p>
       <p class="note">The estimate of children not enrolled runs from <span id="neLow"></span> to <span id="neHigh"></span> (95% interval, survey error only).</p>
     </div>
+  </div>
+</section>
+
+<section class="w">
+  <h2>At least 136,000 of them already get Medicaid or SNAP.</h2>
+  <div class="two">
+    <div>
+      <p>Either one counts as proof of income for WIC, so these children qualify on income automatically. And the state already has a record of most of the children WIC is missing.</p>
+      <p>No one publishes matched records, so this is a minimum. About 276,000 young children have Medicaid or live in a home with SNAP. WIC enrolls 139,000. Even if every one of those also had Medicaid or SNAP, 136,000 would be left over.</p>
+      <p>Nationally the same sum gives at least 2.7 million. USDA's 2023 survey estimate, which asks families directly, is 3.9 million.</p>
+    </div>
+    <figure><svg id="file" viewBox="0 0 640 330" role="img" aria-label="Three estimates of the minimum number of Pennsylvania children on Medicaid or SNAP but not in WIC: 136,000, 106,000 and 154,000, out of 177,000 not enrolled"></svg>
+      <figcaption class="note">Survey error on the first bar runs from 121,000 to 152,000. The second assumes the survey counted every young child on CHIP, which doesn't qualify a family, as Medicaid. The third uses <a href="https://www.papartnerships.org/wp-content/uploads/2025/11/2025-SOCH-Pennsylvania-Fact-Sheet.pdf">September 2025 enrollment</a> for children under 6, scaled to under 5, and leaves out SNAP.</figcaption></figure>
   </div>
 </section>
 
@@ -179,9 +192,33 @@ footer{margin-top:96px;border-top:3px solid var(--ink);padding:26px 0 56px;font-
 </section>
 
 <section class="w">
+  <h2>Pennsylvania already contacts these families. Does it work?</h2>
+  <div class="two">
+    <div>
+      <p>The state's WIC office <a href="https://www.cbpp.org/sites/default/files/5-28-26fa.pdf">told a national survey</a> that it gets Medicaid and SNAP records every month and reaches out by mail, phone and text. Its enrollment rate is still among the lowest, and this project found no published results.</p>
+      <p>Comparing states doesn't settle it. The 27 that do this kind of outreach enroll 53% of eligible children on average, and the 22 that don't enroll 56%. A gap that size could be chance, and states with low enrollment may be the ones that start outreach.</p>
+      <p>Trials in four states are better evidence. Texting helped in two, by 1.8 points at most. If all 136,000 children responded like the families in those two, one round of texts would enroll about 500 to 2,500 of them.</p>
+      <p>Many families who said yes to a text never got as far as an appointment. That step is worth testing next.</p>
+    </div>
+    <figure><svg id="pilots" viewBox="0 0 640 300" role="img" aria-label="Share of families enrolling in WIC with and without text messages in four state trials"></svg>
+      <figcaption class="note">Share of families who enrolled, with and without texts. Massachusetts had to rebuild its comparison group after an error. Montana's trial was small. Source: <a href="https://www.cbpp.org/sites/default/files/atoms/files/1-5-21fa.pdf">CBPP and Benefits Data Trust, 2021</a>.</figcaption></figure>
+  </div>
+  <div class="two" style="margin-top:52px">
+    <div><h3>A trial Pennsylvania could run</h3>
+      <p style="margin-top:8px">Split the families on the monthly list at random. Half get today's message. Half get a message with an appointment time already booked, which they can change. After 90 days, compare how many enrolled.</p>
+      <p class="note">Assumes 7% enroll with today's message, the rate for Virginia families who got no texts. Built to find a real change 80% of the time and raise a false alarm 5% of the time. In 20,000 simulated trials it did both.</p></div>
+    <div class="trial">
+      <label>Smallest improvement worth finding: <output id="tLift"></output><input id="tR" type="range" min="0.5" max="4" step="0.1" value="1"></label>
+      <p style="font-size:16px">Families needed in each group</p><p class="big" id="tN" style="margin-top:2px"></p><p id="tNote" aria-live="polite" style="margin-top:8px;font-size:16.5px;min-height:3.2em"></p>
+    </div>
+  </div>
+</section>
+
+<section class="w">
   <h2>What to do about it</h2>
   <div class="do">
     <div><h3>State WIC office</h3><p>Replace the income table, and set a reminder for every July 1.</p><p class="note">Costs almost nothing. Removes a wrong answer for about 1,800 children.</p></div>
+    <div><h3>State WIC and Medicaid offices</h3><p>Publish how many children on Medicaid or SNAP aren't in WIC, and test a pre-booked appointment against today's message.</p><p class="note">The records are already shared each month. At least 136,000 children are on them.</p></div>
     <div><h3>Local clinics</h3><p>Contact families in the two months before a child's first birthday, and again before the second.</p><p class="note">Enrollment is 12 points lower at age 1 than for babies, and 13 points lower again at age 2. Try it in a few clinics first and compare.</p></div>
     <div><h3>Food banks and libraries</h3><p>Tell parents of 2- to 4-year-olds that WIC isn't only for babies.</p><p class="note">Ages 2 to 4 make up about 21,700 of those 37,000 children.</p></div>
   </div>
@@ -243,6 +280,7 @@ footer{margin-top:96px;border-top:3px solid var(--ink);padding:26px 0 56px;font-
         <li>Household records are from 2024 and enrollment is from 2026.</li>
         <li>Only 23 surveyed children fall in the gap, so the 1,800 comes from a smoothed income curve. A direct count gives 2,000, with much more error.</li>
         <li>Census has no county count of WIC-eligible children. County figures combine local income data with statewide odds of qualifying. In 20 counties large enough to check, they track direct survey estimates closely (correlation 0.99) but differ by 24% on average.</li>
+        <li>The 136,000 comes from adding and subtracting totals, not from matched records. USDA warns against basing state policy on totals like these, and says states should match records themselves. That's why it's given as a minimum, with a worst case.</li>
         <li>The state left cells blank for tiny counties in 128 of 4,824 county-months. Those were filled from another state report.</li>
         <li>The groups whose links were checked were chosen by hand.</li>
       </ul>
@@ -288,6 +326,19 @@ $('cost').textContent='$'+pa.monthly_cost.toFixed(2);$('lnk').textContent=N(D.li
  S(s,'text',{x:20,y:52,class:'b',style:'font-size:30px'},'177,000');S(s,'text',{x:20,y:78},'eligible children not enrolled');
  S(s,'text',{x:L+36+l+14,y:L-22,class:'b',style:'font-size:22px'},'1,800');S(s,'text',{x:L+36+l+14,y:L-2},'affected by');S(s,'text',{x:L+36+l+14,y:L+17},'the old table')}
 
+{const s=$('file'),f=D.file.pa,k=600/f.missing;[['Census survey',f.at_least,BLUE],['If the survey mistook CHIP for Medicaid',f.worst_case,INK],['Medicaid enrollment records',f.official_at_least,INK]].forEach(([n,v,c],i)=>{const y=24+i*92;
+ S(s,'text',{x:0,y:y-6},n);S(s,'rect',{x:0,y,width:600,height:40,fill:'#dfe3ea'});S(s,'rect',{x:0,y,width:v*k,height:40,fill:c});S(s,'text',{x:12,y:y+27,class:'b',style:'fill:#fff;font-size:19px'},'At least '+near(v,1000))});
+ S(s,'line',{x1:600,x2:600,y1:18,y2:262,stroke:INK});S(s,'text',{x:600,y:284,class:'b','text-anchor':'end'},near(f.missing,1000)+' eligible, not in WIC')}
+
+{const s=$('pilots'),X=v=>150+v*3700;[0,.05,.1].forEach(v=>{S(s,'line',{x1:X(v),x2:X(v),y1:34,y2:250,stroke:v?LINE:INK});S(s,'text',{x:X(v),y:274,class:'s','text-anchor':'middle'},v*100+'%')});
+ S(s,'circle',{cx:156,cy:10,r:7,fill:BLUE});S(s,'text',{x:170,y:15},'Got texts');S(s,'circle',{cx:276,cy:10,r:6,fill:'#fff',stroke:INK,'stroke-width':2.5});S(s,'text',{x:290,y:15},'No texts');
+ Object.entries(D.file.pilots).forEach(([n,[a,b]],i)=>{const y=62+i*52;S(s,'text',{x:0,y:y+5},n);S(s,'line',{x1:X(a),x2:X(b),y1:y,y2:y,stroke:GRAY,'stroke-width':3});S(s,'circle',{cx:X(b),cy:y,r:7,fill:'#fff',stroke:INK,'stroke-width':2.5});S(s,'circle',{cx:X(a),cy:y,r:8,fill:BLUE});
+  const d=(a-b)*100;S(s,'text',{x:X(Math.max(a,b))+18,y:y+5,class:'b'},(d>0?'+':'\u2212')+Math.abs(d).toFixed(1)+(i?'':' points'));const h=S(s,'rect',{x:150,y:y-22,width:470,height:44,fill:'transparent'});tip(h,`${n}: ${(a*100).toFixed(1)}% enrolled with texts, ${(b*100).toFixed(1)}% without`)})}
+
+{window.need=(b,d)=>{const n=b+d;return Math.ceil((1.959963985+.841621234)**2*(b*(1-b)+n*(1-n))/d**2)};
+ const go=()=>{const d=+$('tR').value,n=need(D.file.trial.base,d/100);$('tLift').textContent=d.toFixed(1)+(d==1?' point':' points');$('tN').textContent=N(n);
+  $('tNote').textContent=`From 7% enrolling to ${(7+d).toFixed(1)}%. If the new message wins by that much, use it for everyone.`};$('tR').oninput=go;go()}
+
 {const s=$('ages'),X=i=>70+i*112,Y=v=>300-v*2.95;[0,25,50,75].forEach(v=>{S(s,'line',{x1:40,x2:530,y1:Y(v),y2:Y(v),stroke:v?LINE:INK});S(s,'text',{x:32,y:Y(v)+5,class:'s','text-anchor':'end'},v+(v==75?'%':''))});
  ['Under 1','1','2','3','4'].forEach((t,i)=>S(s,'text',{x:X(i),y:325,class:'s','text-anchor':'middle'},t));S(s,'text',{x:X(2),y:350,class:'s','text-anchor':'middle'},"Child's age");
  [[2,GRAY,'United States'],[1,BLUE,'Pennsylvania']].forEach(([k,c,name])=>{S(s,'path',{d:D.cover.map((r,i)=>(i?'L':'M')+X(i)+' '+Y(r[k])).join(''),fill:'none',stroke:c,'stroke-width':k==1?4:2.5});
@@ -329,6 +380,6 @@ $('cost').textContent='$'+pa.monthly_cost.toFixed(2);$('lnk').textContent=N(D.li
   $('reach').textContent=near(t,100);$('reach2').textContent=`children, ${pct(t/all)}% of those in the state who qualify but aren't enrolled`;$('picks').innerHTML='';k.forEach(c=>{const l=document.createElement('li');l.textContent=c.county;if(c.rural)l.className='r';$('picks').append(l)})};
  $('nC').oninput=$('nR').oninput=draw;draw();$('cinfo').textContent='Select a county to see its numbers. Dark blue counties are picked. Lighter blue ones are picked and rural.'}
 
-const T=D.cost.tables;[['Census person records, every state, 2024','National estimate',D.summary.people_read],['Young children in PA and CT, 2024','Who qualifies, by age and income',T.child],['Census replicate weights','Survey error',T.child_weight],['USDA monthly WIC files','Enrollment and food cost',T.wic_month],['USDA yearly WIC files','Cross-check',T.wic_year],['Census and labor data by county, 2010 to 2024','SNAP study',T.county_year],['Pennsylvania county WIC reports, 72 months','County planner',D.countySummary.rows],['Links on 53 public pages','Link check',T.link_check]].forEach(r=>{const t=$('src').insertRow();t.innerHTML=`<td>${r[0]}</td><td>${r[1]}</td><td class="n">${N(r[2])}</td>`});
+const T=D.cost.tables;[['Census person records, every state, 2024','National estimate',D.summary.people_read],['Young children in PA and CT, 2024','Who qualifies, by age and income',T.child],['Census replicate weights','Survey error',T.child_weight],['USDA monthly WIC files','Enrollment and food cost',T.wic_month],['USDA yearly WIC files','Cross-check',T.wic_year],['Census and labor data by county, 2010 to 2024','SNAP study',T.county_year],['Pennsylvania county WIC reports, 72 months','County planner',D.countySummary.rows],['Survey of state WIC offices, 2025 to 2026','Which states do outreach',51],['Links on 53 public pages','Link check',T.link_check]].forEach(r=>{const t=$('src').insertRow();t.innerHTML=`<td>${r[0]}</td><td>${r[1]}</td><td class="n">${N(r[2])}</td>`});
 </script>
 </body></html>

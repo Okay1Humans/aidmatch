@@ -20,6 +20,7 @@ data = {
     "county": county[["fips", "county", "eligible", "enrolled", "rate", "rate_low", "rate_high", "not_enrolled", "rural"]].round(3).to_dict("records"),
     "shapes": shapes, "countySummary": read("county/summary.json"),
     "cost": cost, "study": study, "links": links,
+    "file": read("on_file/summary.json"),
     "curve": curve[curve.state == "Pennsylvania"][["income_over_limit", "children"]].round(2).values.tolist(),
     "states": states.set_index("state").result.to_dict(), "summary": read("national/summary.json"),
     "national": nat[["state", "name", "rate", "rate_se", "usda_rate", "missing"]].to_dict("records"), "cover": cover.values.tolist(),
