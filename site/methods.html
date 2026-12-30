@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How it was done | AidMatch</title>
+<meta name="description" content="Data sources, methods, checks, limits and what didn't work.">
+<meta property="og:title" content="How it was done | AidMatch">
+<meta property="og:description" content="Data sources, methods, checks, limits and what didn't work.">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://okay1humans.github.io/aidmatch/share.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="177,000 eligible Pennsylvania children aren't in WIC. At least 136,000 already get Medicaid or SNAP.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="author" content="Anna Lin">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23dfe3ea'/%3E%3Crect y='18' width='14' height='14' fill='%231638e6'/%3E%3C/svg%3E">
+<meta property="og:url" content="https://okay1humans.github.io/aidmatch/methods.html">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="w"><b><a href="./">AidMatch</a></b><span class="by">By Anna Lin, with Claude (AI). Checked December 29, 2026.</span>
+<nav aria-label="Pages"><a href="children.html">Who's missing</a><a href="counties.html">County planner</a><a href="states.html">All states</a><a href="action.html">What to do</a><a href="methods.html" aria-current=page>Methods</a><a href="https://github.com/Okay1Humans/aidmatch">Code</a></nav></div></header>
+<main>
+<section class="w" id="method">
+  <h1 class="t">How it was done</h1>
+  <div class="scroll" style="margin-top:28px"><table class="plain"><thead><tr><th>Question</th><th>Method</th><th>Check</th></tr></thead><tbody>
+    <tr><td>Who qualifies?</td><td>Survey estimates from 3.4 million Census records, in SQL and Python</td><td>4.5 points from USDA's rates on average, across 51 programs</td></tr>
+    <tr><td>Where do they live?</td><td>County estimates from local income data, and 72 months of state PDF reports</td><td>Within 0.01% of USDA's enrollment totals</td></tr>
+    <tr><td>Which counties first?</td><td>Integer programming, with a minimum number of rural counties</td><td>The page's planner gives the same picks as the solver</td></tr>
+    <tr><td>What did the old table cost?</td><td>40,000 simulations of children affected, enrollment and food cost</td><td>Shown for several what-if rates, since the real one is unknown</td></tr>
+    <tr><td>Does unemployment move SNAP?</td><td>Regression following each county over time</td><td>Repeated in R, same answer</td></tr>
+    <tr><td>Would a new message work?</td><td>Sample size for a randomized trial</td><td>20,000 simulated trials</td></tr>
+  </tbody></table></div>
+  <div style="margin-top:48px">
+  <details><summary>Two official numbers disagreed by 26%. Here's why.</summary>
+  <div class="two">
+    <div>
+      <p>USDA publishes WIC enrollment by month and by year. For Oklahoma in 2025, the two were 26% apart.</p>
+      <p>The yearly figure includes nine tribal programs that the monthly file lists separately. Adding them back closed the gap to the person. The same rule fixed all <span id="recN"></span> mismatches in the files.</p>
+    </div>
+    <figure><svg id="okla" viewBox="0 0 640 190" role="img" aria-label="Oklahoma WIC enrollment: monthly file plus tribal programs equals the yearly file"></svg></figure>
+  </div>
+  </details>
+  <details><summary>Two things that didn't work: forecasting, and a result that flipped</summary>
+  <div class="two">
+    <div>
+      <h3>Forecasting enrollment</h3>
+      <p style="margin-top:8px">For SNAP by county, a regression on past growth and unemployment missed by 3.9% on average. Assuming nothing would change missed by 3.3%. The simple guess won in 9 of 11 years.</p>
+      <p>A newer model for WIC did 5% better than that guess across states, which could be luck. Tried unchanged on 36 Pennsylvania counties, it did 5% worse. It isn't used here.</p>
+      <p>Statewide SNAP enrollment also fell 12% in a year, which neither approach would have seen coming.</p>
+      <p>Forecast ranges meant to hold 90% of the time held 84% of the time. The worst year was 2018, at 67%.</p>
+    </div>
+    <div>
+      <h3>A result that flipped</h3>
+      <p style="margin-top:8px">Compare counties directly and higher unemployment goes with <em>lower</em> SNAP enrollment. That's because Pennsylvania's high-unemployment counties tend to be small.</p>
+      <figure style="margin-top:20px"><svg id="flip" viewBox="0 0 640 190" role="img" aria-label="Effect of one point of unemployment on SNAP enrollment, with and without controls"></svg></figure>
+      <p style="margin-top:14px">Follow each county over time and it reverses: one more point of unemployment goes with about 1.2% more people on SNAP. The range is wide, 0.1% to 2.4%.</p>
+    </div>
+  </div>
+  </details>
+  </div>
+  <div class="two">
+    <div>
+      <p>One SQL database holds the Pennsylvania, USDA, labor and link data. Its estimates come from queries that use the Census Bureau's 80 replicate weights to measure survey error.</p>
+      <p>The main regression and link test were run again in R, with the same answers.</p>
+      <h3 style="margin-top:28px">Limits</h3>
+      <ul style="margin-top:8px;font-size:16.5px">
+        <li>Census asks about yearly income. WIC can use current income, so some families are misplaced.</li>
+        <li>"Household" in the survey isn't always the same as a WIC family.</li>
+        <li>Household records are from 2024 and enrollment is from 2026.</li>
+        <li>Only 23 surveyed children fall in the gap, so the 1,800 comes from a smoothed income curve. A direct count gives 2,000, with much more error.</li>
+        <li>Census has no county count of WIC-eligible children. County figures combine local income data with statewide odds of qualifying. In 20 counties large enough to check, they track direct survey estimates closely (correlation 0.99) but differ by 24% on average.</li>
+        <li>The 136,000 comes from adding and subtracting totals, not from matched records. USDA warns against basing state policy on totals like these, and says states should match records themselves. That's why it's given as a minimum, with a worst case.</li>
+        <li>The state left cells blank for tiny counties in 128 of 4,824 county-months. Those were filled from another state report.</li>
+        <li>The groups whose links were checked were chosen by hand.</li>
+      </ul>
+    </div>
+    <div class="scroll"><table class="plain"><thead><tr><th>Source</th><th>Used for</th><th class="n">Rows</th></tr></thead><tbody id="src"></tbody></table></div>
+  </div>
+</section>
+
+</main>
+<footer><div class="w"><p>AidMatch is a project by Anna Lin. <a href="https://github.com/Okay1Humans/aidmatch">See the code and data</a>. Code and analysis were produced with an AI assistant, Claude. It isn't connected to any government agency, and it can't tell you whether you qualify. For that, call Pennsylvania WIC at 1-800-942-9467.</p></div></footer>
+<div id="tip" role="status"></div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body></html>

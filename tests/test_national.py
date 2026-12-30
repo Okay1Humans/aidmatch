@@ -37,7 +37,7 @@ def test_usda_table_was_read_correctly():
 
 
 def test_report_quotes_the_summary():
-    page = (ROOT / "site/index.html").read_text()
+    page = "".join(p.read_text() for p in sorted((ROOT / "site").glob("*.html")))
     for text in (f"{S['missing'] / 1e6:.1f} million eligible", f"{S['people_read'] / 1e6:.1f} million Census records", f"{S['average_miss']:.1f} points on average",
                  f"{S['within_5']} of 51 are within", f"{round(S['extra_children'], -3):,.0f} more children"):
         assert text in page, text

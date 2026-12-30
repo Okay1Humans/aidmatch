@@ -1,0 +1,27 @@
+<div class="w hero">
+  <div>
+    <h1>Pennsylvania's WIC page still shows last year's income limits.</h1>
+    <p>WIC pays for food for babies, young children and mothers. Its limits went up on July 1, 2026. Six months later, the state's page tells some families they earn too much when they don't.</p>
+    <p>That's easy to fix. Working out what it costs turned up a much larger problem.</p>
+    <p class="note"><a href="https://www.pa.gov/agencies/health/programs/maternal-health-and-infant-care/wic/income">See the state's page</a> and <a href="https://www.fna.usda.gov/wic/fr-042926">the federal update</a>. The page may have been fixed since it was checked.</p>
+  </div>
+  <div>
+    <table class="limits"><thead><tr><th>People in<br>the home</th><th>Posted by the state<br>(ended June 30)</th><th>In force now</th></tr></thead><tbody id="rows"></tbody></table>
+    <div class="try">
+      <label>A family of <select id="size" aria-label="People in the home"></select></label> earning <output id="pay"></output> a year
+      <input id="inc" type="range" step="100" aria-label="Yearly income">
+      <div class="ans" aria-live="polite"><div>The posted table says<strong id="a1"></strong></div><div>The real limit says<strong id="a2"></strong></div></div>
+    </div>
+  </div>
+</div>
+
+<section class="w" id="findings">
+  <h2>The short version</h2>
+  <ul class="short">
+    <li><a href="children.html"><b>177,000</b><span>eligible Pennsylvania children under 5 aren't in WIC. Only 44% of those who qualify are enrolled.</span><i>The estimate</i></a></li>
+    <li><a href="children.html#listed"><b>136,000</b><span>of them, at least, already get Medicaid or SNAP, so the state has their records.</span><i>The proof</i></a></li>
+    <li><a href="counties.html"><b>12 of 67</b><span>counties hold 56% of the 177,000, with four rural counties included.</span><i>Try the planner</i></a></li>
+    <li><a href="action.html#trial"><b>10,887</b><span>families in each group is enough to test whether a new message enrolls 1 point more.</span><i>The trial design</i></a></li>
+    <li><a href="states.html"><b>4th lowest</b><span>is where Pennsylvania's enrollment rate ranks among the states and DC.</span><i>All states</i></a></li>
+  </ul>
+</section>

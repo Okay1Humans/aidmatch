@@ -1,0 +1,18 @@
+<section class="w" id="planner">
+  <h1 class="t">Where to start: a few counties hold most of the children WIC is missing.</h1>
+  <p style="margin-top:22px;max-width:44em">Choose how many counties a pilot can cover, and how many must be rural. The planner picks the counties with the most eligible children who aren't enrolled.</p>
+  <div class="plan">
+    <div><svg id="pa" role="group" aria-label="Map of Pennsylvania counties. Picked counties are blue."></svg>
+      <p class="note" id="cinfo" aria-live="polite" style="margin-top:14px;min-height:3em"></p></div>
+    <div>
+      <label>Counties in the pilot: <output id="nOut"></output><input id="nC" type="range" min="1" max="30" value="12"></label>
+      <label>At least this many rural: <output id="rOut"></output><input id="nR" type="range" min="0" max="12" value="4"></label>
+      <p style="font-size:16px">These counties are home to</p><p class="big" id="reach" style="margin-top:2px"></p><p id="reach2" style="margin-top:8px;font-size:16.5px"></p>
+      <ol id="picks"></ol>
+    </div>
+  </div>
+  <div class="two" style="margin-top:48px">
+    <div><h3>What the rural rule costs</h3><p style="margin-top:8px">Pennsylvania's 12 most populated counties hold 62% of the children who qualify but aren't enrolled. None of the 12 is rural. Requiring four rural counties lowers that to 56%. That's a choice for people to make, not a formula.</p></div>
+    <div><h3>Read a low rate with care</h3><p style="margin-top:8px">Lancaster enrolls about 30% of eligible children, one of the lowest rates. It also has a large Amish community, and many Amish families turn down government aid. A low rate shows where to ask questions, not who to blame.</p></div>
+  </div>
+</section>

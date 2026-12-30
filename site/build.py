@@ -1,4 +1,4 @@
-"""Fill site/template.html with the saved results. Run: python site/build.py"""
+"""Build the report's pages from site/pages and the saved results. Run: python site/build.py"""
 import json
 from pathlib import Path
 
@@ -26,6 +26,32 @@ data = {
     "national": nat[["state", "name", "rate", "rate_se", "usda_rate", "missing"]].to_dict("records"), "cover": cover.values.tolist(),
     "oklahoma": {"monthly": ok.from_months, "yearly": ok.published, "programs": int(ok.tribal_programs)},
 }
-page = (ROOT / "site/template.html").read_text().replace("/*DATA*/null", json.dumps(data, default=float).replace("</", "<\\/"))
-(ROOT / "site/index.html").write_text(page)
-print("site/index.html", len(page) // 1024, "KB")
+SITE = ROOT / "site"
+# file, menu name, browser title, description for search and link previews
+PAGES = [
+    ("index", "", "AidMatch: Pennsylvania's WIC page still shows last year's income limits", "About 177,000 eligible Pennsylvania children aren't in WIC. At least 136,000 of them already get Medicaid or SNAP."),
+    ("children", "Who's missing", "Who's missing from WIC in Pennsylvania | AidMatch", "Only 44% of eligible Pennsylvania children under 5 are in WIC. Most of the rest already get Medicaid or SNAP."),
+    ("counties", "County planner", "County planner | AidMatch", "Pick how many Pennsylvania counties a WIC pilot can cover, and see how many children it would reach."),
+    ("states", "All states", "WIC enrollment in every state | AidMatch", "Estimated share of eligible children enrolled in WIC in every state, checked against USDA's rates."),
+    ("action", "What to do", "What Pennsylvania could do about it | AidMatch", "What past outreach trials found, and a trial Pennsylvania could run."),
+    ("methods", "Methods", "How it was done | AidMatch", "Data sources, methods, checks, limits and what didn't work."),
+]
+
+
+def build():
+    (SITE / "data.js").write_text("const D=" + json.dumps(data, default=float) + ";\n")
+    layout = (SITE / "layout.html").read_text()
+    for i, (name, label, title, about) in enumerate(PAGES):
+        menu = "".join(f'<a href="{n}.html"{" aria-current=page" if n == name else ""}>{m}</a>' for n, m, *_ in PAGES[1:])
+        after = PAGES[i + 1] if i + 1 < len(PAGES) else None
+        fill = {"title": title, "about": about, "path": "" if name == "index" else f"{name}.html", "menu": menu, "body": (SITE / "pages" / f"{name}.html").read_text().strip(),
+                "next": f'<div class="w next"><a href="{after[0]}.html">{after[1]}<span>Next page</span></a></div>' if after else ""}
+        page = layout
+        for key, value in fill.items():
+            page = page.replace("{" + key + "}", value)
+        (SITE / f"{name}.html").write_text(page)
+        print(f"site/{name}.html", len(page) // 1024, "KB")
+
+
+if __name__ == "__main__":
+    build()

@@ -5,9 +5,9 @@
 | Collect, validate and organize data from multiple sources | Combines Census, USDA, labor, HHS and state data, plus 1,117 web links | `aidmatch/get_data.py`, `aidmatch/warehouse.py` |
 | Resolve discrepancies across datasets | Found USDA's two WIC counts up to 26% apart, traced it to tribal programs, and fixed all 24 mismatches | `sql/03_reconcile_wic.sql`, `data/cost/quality.csv` |
 | Statistical methods and predictive modeling | Survey estimates with error, regression, forecasts tested on past years | `aidmatch/cost.py`, `aidmatch/study.py` |
-| Inform decisions | Four recommendations, each with its size; a planning target of 37,000 more children | `site/index.html` |
-| Reports, dashboards, visualizations | Report page with custom charts, and a list checker with downloadable reports | `site/`, `app.py` |
-| Maintain and improve data systems | 61 automated tests; page checks that store each run and flag changes | `tests/`, `aidmatch/monitor.py` |
+| Inform decisions | Four recommendations, each with its size; a planning target of 37,000 more children | `site/action.html` |
+| Reports, dashboards, visualizations | Six-page report with custom charts, and a list checker with downloadable reports | `site/`, `app.py` |
+| Maintain and improve data systems | 68 automated tests; page checks that store each run and flag changes | `tests/`, `aidmatch/monitor.py` |
 | Databases, data management, infrastructure | Nine-table SQL database with keys, rules and a view | `sql/01_schema.sql` |
 | Large datasets and scalability | 3.4 million Census records from 102 files, reduced state by state | `aidmatch/national.py` |
 | Optimization | Integer program that picks pilot counties under a rural rule | `choose()` in `aidmatch/county.py` |

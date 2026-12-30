@@ -58,7 +58,7 @@ def test_r_and_python_agree():
 
 
 def test_report_page_uses_the_saved_results():
-    page = (ROOT / "site/index.html").read_text()
+    page = "".join(p.read_text() for p in sorted((ROOT / "site").glob("*.html")))
     r = json.loads((ROOT / "data/cost/results.json").read_text())
     kids = r["states"]["Pennsylvania"]["not_enrolled"]["children"]["middle"]
     assert f"{round(kids, -3):,.0f} eligible children" in page

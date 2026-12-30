@@ -9,7 +9,7 @@ from aidmatch.monitor import ROOT
 
 T = pd.read_csv(ROOT / "data/on_file/states.csv").set_index("state")
 S = json.loads((ROOT / "data/on_file/summary.json").read_text())
-PAGE = (ROOT / "site/index.html").read_text()
+PAGE = "".join(p.read_text() for p in sorted((ROOT / "site").glob("*.html")))
 
 
 def test_minimum_holds_for_any_overlap():
