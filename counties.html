@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>County planner | AidMatch</title>
+<meta name="description" content="Pick how many Pennsylvania counties a WIC pilot can cover, and see how many children it would reach.">
+<meta property="og:title" content="County planner | AidMatch">
+<meta property="og:description" content="Pick how many Pennsylvania counties a WIC pilot can cover, and see how many children it would reach.">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://okay1humans.github.io/aidmatch/share.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="177,000 eligible Pennsylvania children aren't in WIC. At least 136,000 already get Medicaid or SNAP.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="author" content="Anna Lin">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23dfe3ea'/%3E%3Crect y='18' width='14' height='14' fill='%231638e6'/%3E%3C/svg%3E">
+<meta property="og:url" content="https://okay1humans.github.io/aidmatch/counties.html">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="w"><b><a href="./">AidMatch</a></b><span class="by">By Anna Lin, with Claude (AI). Checked December 29, 2026.</span>
+<nav aria-label="Pages"><a href="children.html">Who's missing</a><a href="counties.html" aria-current=page>County planner</a><a href="states.html">All states</a><a href="action.html">What to do</a><a href="methods.html">Methods</a><a href="https://github.com/Okay1Humans/aidmatch">Code</a></nav></div></header>
+<main>
+<section class="w" id="planner">
+  <h1 class="t">Where to start: a few counties hold most of the children WIC is missing.</h1>
+  <p style="margin-top:22px;max-width:44em">Choose how many counties a pilot can cover, and how many must be rural. The planner picks the counties with the most eligible children who aren't enrolled.</p>
+  <div class="plan">
+    <div><svg id="pa" role="group" aria-label="Map of Pennsylvania counties. Picked counties are blue."></svg>
+      <p class="note" id="cinfo" aria-live="polite" style="margin-top:14px;min-height:3em"></p></div>
+    <div>
+      <label>Counties in the pilot: <output id="nOut"></output><input id="nC" type="range" min="1" max="30" value="12"></label>
+      <label>At least this many rural: <output id="rOut"></output><input id="nR" type="range" min="0" max="12" value="4"></label>
+      <p style="font-size:16px">These counties are home to</p><p class="big" id="reach" style="margin-top:2px"></p><p id="reach2" style="margin-top:8px;font-size:16.5px"></p>
+      <ol id="picks"></ol>
+    </div>
+  </div>
+  <div class="two" style="margin-top:48px">
+    <div><h3>What the rural rule costs</h3><p style="margin-top:8px">Pennsylvania's 12 most populated counties hold 62% of the children who qualify but aren't enrolled. None of the 12 is rural. Requiring four rural counties lowers that to 56%. That's a choice for people to make, not a formula.</p></div>
+    <div><h3>Read a low rate with care</h3><p style="margin-top:8px">Lancaster enrolls about 30% of eligible children, one of the lowest rates. It also has a large Amish community, and many Amish families turn down government aid. A low rate shows where to ask questions, not who to blame.</p></div>
+  </div>
+</section>
+<div class="w next"><a href="states.html">All states<span>Next page</span></a></div>
+</main>
+<footer><div class="w"><p>AidMatch is a project by Anna Lin. <a href="https://github.com/Okay1Humans/aidmatch">See the code and data</a>. Code and analysis were produced with an AI assistant, Claude. It isn't connected to any government agency, and it can't tell you whether you qualify. For that, call Pennsylvania WIC at 1-800-942-9467.</p></div></footer>
+<div id="tip" role="status"></div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body></html>
